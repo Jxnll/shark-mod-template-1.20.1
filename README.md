@@ -12,7 +12,6 @@ El objetivo del proyecto es implementar una criatura con modelo 3D, texturas, an
 - Modelo 3D y textura propios.
 - Animaciones mediante GeckoLib.
 - Movimiento y navegación acuática.
-- Inteligencia artificial para detectar y perseguir jugadores.
 - Ataque cuerpo a cuerpo.
 - Huevo de aparición personalizado.
 
@@ -41,6 +40,13 @@ En el desarrollo se aplicaron los siguientes conceptos:
 - **Encapsulamiento:** se utilizan atributos privados para proteger información interna de la entidad.
 - **Polimorfismo:** se sobrescriben métodos heredados para personalizar el comportamiento del tiburón.
 - **Abstracción:** se utilizan sistemas de navegación, movimiento y animación proporcionados por las bibliotecas de Minecraft y GeckoLib.
+
+## Diagramas de flujo
+
+### Modelo del tiburón
+![Diagrama](imagenesmermaid-diagram(1).png)
+
+![Diagrama](imagenesmermaid-diagram.png)
 
 ## Instalación
 
