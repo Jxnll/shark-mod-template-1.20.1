@@ -46,8 +46,6 @@ En el desarrollo se aplicaron los siguientes conceptos:
 ### Modelo del tiburón
 ![Diagrama](./imagenes/mermaid-diagram%281%29.png)
 
-![Diagrama](imagenes/mermaid-diagram.png)
-
 ## Instalación
 
 1. Instalar Minecraft Java Edition 1.20.1.
