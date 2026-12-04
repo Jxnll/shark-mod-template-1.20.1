@@ -1,4 +1,4 @@
-# 🦈 Shark Mod
+# Mod tiburon Proyecto POOE
 
 ## Descripción del proyecto
 
