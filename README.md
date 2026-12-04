@@ -44,7 +44,7 @@ En el desarrollo se aplicaron los siguientes conceptos:
 ## Diagramas de flujo
 
 ### Modelo del tiburón
-![Diagrama](images/mermaid-diagram(1).png)
+![Diagrama](./imagenes/mermaid-diagram%281%29.png)
 
 ![Diagrama](imagenes/mermaid-diagram.png)
 
